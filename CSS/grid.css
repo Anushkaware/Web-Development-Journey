@@ -1,0 +1,20 @@
+/* Setting a container's display to grid will make all children drid items */
+.container{
+    width: 600px;
+    height: 300px;
+    background-color: black;
+    display:grid;
+    grid-template-rows: 50px 50px 50px  50px;
+.item{
+    width: 100px;
+    height: 50px;
+    background-color:greenyellow;
+    border:2px solid black;
+    text-align: center;
+}
+/* Repeat is used to divide all available space: 
+grid-template-rows:repeat(count,1fr)
+grid-template-coloumns:repeat(count,1fr)
+grid-template-rows:repeat(2,1fr)
+grid-template-rows:1fr 1fr
+ */

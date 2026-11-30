@@ -1,0 +1,13 @@
+*{
+    font-family: 'Courier New', Courier, monospace;
+}
+h1{
+    color: #1b73e4;
+}
+#sea{
+    color:#fff;
+    background-color: #000;
+}
+.userbtn{
+    background-color: aqua;
+}

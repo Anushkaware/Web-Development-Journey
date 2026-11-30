@@ -1,0 +1,60 @@
+/* h1{
+    text-align: center;
+    border:solid;
+    font-weight:100;
+     text-decoration:line-through;
+} */
+ /* h1{
+    FONT-FAMILY:League spartan;
+    color:#ffa511;
+    text-align: center;
+   font-size:55px;
+   font-weight: 900;
+   lettter-spacing: 2px;
+   line-height: 1.5;
+   text-decoration:teal double underline;
+   text-transform: uppercase;
+ }
+h3{
+    text-align: right;
+    border:solid;
+    text-decoration:underline;
+}
+p{
+    font-weight:normal;
+    text-decoration:line-through;
+    line-height: 3.5;
+    letter-spacing: 2px;
+    font-family: 'Courier New', Courier, monospace; */
+/* Change the color of the poem in the page to brown (use the hex code for color). */
+
+p{
+    color:#964B00;
+   
+    line-height: 30px;
+}
+H1,H3,P{
+    TEXT-ALIGN: center;
+}
+h3{
+    color:#000;
+}
+a{
+    color:green;
+    text-decoration:none;
+}
+button{
+    background-color:#fff;
+    color:blueviolet;
+}
+h1{
+    color:red;
+    text-decoration:underline;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+textarea{
+    color:black;
+}
+span{
+    text-decoration:underline;
+}

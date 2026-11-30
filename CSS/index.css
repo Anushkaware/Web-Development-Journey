@@ -1,0 +1,80 @@
+*{
+    font-family: courier new;
+}
+h3{
+    color:purple
+}
+h1{
+    color:#b92b27;
+}
+#login{
+    background-color: #fff;
+}
+#signup{
+    background-color: #b92b27;
+    color: #fff;
+}
+.upvote{
+    color:green;
+    background-color: rgb(0, 0, 0, 255);
+}
+/* descendent selector is used to select elements that are nested within a specific parent element. In this case, the selector "p a" targets all anchor (<a>) elements that are descendants of paragraph (<p>) elements. The styles defined for this selector will apply to any <a> elements that are inside <p> tags, regardless of how deeply they are nested.  
+adjacent sibling combinator is used to select elements that are siblings of each other, sharing the same parent element. The selector "p + h3" targets any <h3> element that immediately follows a <p> element.  */
+p a{
+    color:pink;
+    background-color: yellow;
+}
+/* adjacent sibling combinator is used to select elements that are siblings of each other, sharing the same parent element. The selector "p + h3" targets any <h3> element that immediately follows a <p> element.  */ */
+p+h3{
+    color:rgb(191, 255, 0);
+}
+.upvote+button{
+    color:green;
+    background-color: rgb(0, 0, 0, 255);
+}
+
+
+div>input{
+    background-color:powderblue
+}
+input[type="text"]{
+    color:red;
+}
+input[type="password"]{
+    color:green;
+}
+#myid{
+    color:blue;
+}
+div[id="myid"]{
+    color:orange;
+}
+button:hover{
+    background-color: bisque;
+    color:rgb(217, 103, 122)
+}
+button:active{
+    background-color:hotpink
+}
+/* nth-of-type-> it matches element based on their position among siblings of the same type(tag name) */
+.post:nth-of-type(2){
+    background-color:rgb(233, 143, 7);
+}
+h1::first-letter{
+    color:green;
+}
+p::first-line{
+    color:chartreuse
+}
+p::selection{
+    background-color:rgb(255, 0, 0);
+    color:rgb(255, 255, 255);
+}
+/* what is cascade in css?
+In CSS, "cascade" refers to the process by which the browser determines which styles to apply to an element when there are multiple conflicting rules. The cascade takes into account three main factors:
+1. Importance: Styles can be marked as important using the !important declaration. Important styles take precedence over normal styles, regardless of specificity or source order.   */
+/* specificity: CSS rules have different levels of specificity based on the selectors used. More specific selectors (e.g., ID selectors) take precedence over less specific ones (e.g., class or element selectors).   */
+/* order: When multiple rules have the same specificity, the order in which they appear in the stylesheet determines which styles are applied.   */
+/* if specificity become same then we check cascading. */
+/*id>class>element*/
+/* Inheritance in css is a mechanism by which certain properties of a parent element are passed down to its child elements. When a property is inherited, the child element automatically takes on the value of that property from its parent, unless it has its own specific value defined. Not all CSS properties are inheritable; some properties, like color and font-family, are inherited by default, while others, like margin and padding, are not. Inheritance helps maintain consistency in styling across related elements and reduces the need for redundant declarations. */

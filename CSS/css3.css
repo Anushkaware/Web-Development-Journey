@@ -1,0 +1,165 @@
+/* div{
+    height:200px;
+    width: 500px;
+    background-color: pink;
+    border-width:5px;
+    border-style: solid;
+    border-color: black;
+    margin: 20px 30px 40px 50px
+}
+h1{
+    /* border-width: 2px;
+    border-style:dashed;
+    border-color: purple; */
+    /* border shorthand */
+    /* border:5px solid purple;
+    /* border-radius: 50%; */
+    /*margin : 0px;
+}
+button{
+    border:2px solid red;
+    border-radius:10px;
+    padding-left:25px;
+    padding-right:25px;
+    background-color: yellow;
+} */ 
+/* #outer{
+    background-color: pink;
+    height: 250px;
+    width: 60px;
+    border:solid black;
+}
+.red{
+    background-color:red;
+    height:50px;
+    width: 30px;
+    border-radius: 50%;
+    padding-right: 20px 20px 20px 20px; */
+    
+
+
+
+/* .green{
+    background-color:green;
+    height:50px;
+    width: 30px;
+    border-radius: 50%;
+    padding-right: 20px 20px 20px 20px;
+    
+
+
+}
+.yellow{
+    background-color:yellow;
+    height:50px;
+    width: 30px;
+    border-radius: 50%;
+    padding-right: 20px 20px 20px 20px;
+    margin:10px;
+    
+
+
+} */
+ /* #outer{
+    height:200px;
+    width:70px;
+    border:2px solid black;
+    display:block;
+ }
+ .inner{
+    height:50px;
+    width:50px;
+    border:2px solid black;
+    margin:10px;
+    border-radius:50px;
+ }
+ #red{
+    background-color:red;
+    
+}
+ #green{
+    background-color:green;
+}
+ #yellow{
+    background-color:yellow; */
+
+ /* display property -> it sets whether an element is treated as a bloack or inline element and the layout used for its children */
+ /* h1{
+    border:2px solid black;
+    width:50%;
+ }
+ #outer{
+    height:400px;
+    width:400px;
+    background-color:pink;
+    margin:50px;
+ }
+ #inner{
+    height:100px;
+    width:100px;
+    background-color:cornflowerblue;
+    margin-left:10%;
+ } */
+  /* section{
+    font-size:15px;
+  } */
+  /* opacity lie between 0 and 1 */
+  /* div{
+    height:50px;
+    width:200px;
+    text-align:centre;
+    background-color: #7aa874;
+    border:2px solod black;
+    margin:10px auto;
+    box-shadow:2px 2px 8px black; */
+    /* background-color:rgba(255,0,0,1);
+    margin:0 auto;
+    margin-top:10px;
+    transition:margin-top 2s ease-in 0.2s; */
+    /* transition-duration: 10s; */
+    /* transition shorthand  */
+
+  /* }
+  div:hover{
+   /* border-radius:50%; */
+   /* margin-top:400px;
+    background-color:brown;
+  }  */
+    /* div{
+        width:400px;
+        height:200px;
+        background-color: #7aa874;
+        margin: 10px auto;
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe9uq2utkY4aYAQhC19f4B9UioN_JImgjhUk8ZySbVoA&s=10");
+        background-size : auto; */
+   .face{
+    width: 400px;
+    height:400px;
+    background-color: #ffa511;
+    border-radius: 50%;
+   } 
+   .mouth{
+    width:200px;
+    height: 75px;
+    background-color:brown;
+    border-radius:0 0 50px 50px;
+    position:absolute;
+    top:250px;
+    left:100px;
+   }
+   .left-eye,.right-eye{
+    width:100px;
+    height:100px;
+    border-radius:50% ;
+    background-color:black;
+    display: inline-block;
+    position: absolute;
+    left:100px;
+    top:100px;
+   }
+   .right-eye{
+    left:250px;
+    
+   }
+   
+   /* Flexbox-> it is aone dimensional layout method for arranging items in rows or columns */
